@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Insurance Plan Comparator",
+  "description": "A calculator comparing two insurance bundles (Global Life vs. Shin Kong) based on age and gender, projecting premiums up to age 65.",
+  "requestFramePermissions": []
+}
